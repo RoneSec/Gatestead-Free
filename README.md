@@ -8,7 +8,7 @@ risky calls, and keep a record of everything.
 bootable disk image you run as a virtual machine or on a dedicated box. It has
 everything in Gatestead **except** single sign-on (an identity provider) and the
 Gatestead Sandbox, which runs MCP servers in isolation. Those are in
-[Gatestead Enterprise](https://github.com/RoneSec/Gatestead).
+[Gatestead Enterprise](https://ronesec.com/gatestead).
 
 Gatestead Free is free to use, anywhere, at work included. You may not resell it
 or pass copies on — send people here to download it. It is not open source. See

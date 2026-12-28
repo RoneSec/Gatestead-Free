@@ -16,7 +16,9 @@ the [license](LICENSE).
 
 ## Download
 
-Get the latest release from the [Releases page](https://github.com/RoneSec/Gatestead-Free/releases).
+> **The first release is on its way.** Downloads will appear on the
+> [Releases page](https://github.com/RoneSec/Gatestead-Free/releases) shortly.
+
 Each release has:
 
 | File | What it is |

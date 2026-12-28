@@ -1,0 +1,83 @@
+Gatestead Free License
+Version 1.0, December 28, 2026
+
+Copyright 2026 Isaiah Vetrone (RoneSec). All rights reserved.
+
+This is a license for the free edition of Gatestead ("the Software"), between you
+and Isaiah Vetrone ("RoneSec"). By accepting it during setup, or by using the
+Software, you agree to it. If you accept for an organization, you confirm that
+you may do so, and "you" means the organization.
+
+1. What you may do
+
+RoneSec gives you a free, non-exclusive, non-transferable license to:
+
+- install and use the Software anywhere: at home, at work, in a data center or
+  in a cloud, for yourself or for your organization, commercial work included
+- run as many installs as you need
+- make copies for backup and to move an install
+- publish reviews and test results
+
+2. What you may not do
+
+You may not:
+
+- sell, rent, lend, share or publish the Software or copies of it. Send people
+  to the official download instead
+- offer it to others as a hosted or managed service, or include it in a product
+  or service you charge for
+- change it, or create other software from it
+- reverse engineer, decompile or disassemble it, except where the law allows
+  this despite the license
+- remove or hide notices, or try to turn on features of the paid edition
+
+Write to security@ronesec.com for permission to do any of this.
+
+3. Ownership and other parties' software
+
+The Software is licensed, not sold. RoneSec keeps all other rights.
+
+The appliance contains software from other parties, a Linux operating system
+included. Their licenses govern those parts, and section 2 does not limit your
+rights under them. That includes any right to copy or change them, or to reverse
+engineer to debug your changes to a library. The notices come with the
+appliance, together with a way to get the source code where those licenses
+require it.
+
+4. Data
+
+The Software runs on your systems and sends RoneSec no usage data.
+
+5. Updates and support
+
+RoneSec may publish updates but does not have to. There is no promise of
+support. Report security problems to security@ronesec.com. Newer versions may
+come with a newer license, which applies from when you install them.
+
+6. No warranty
+
+The Software is provided "as is" and at your own risk. As far as the law allows,
+RoneSec gives no warranties of any kind, including merchantability, fitness for
+a particular purpose, title and non-infringement. The Software lowers risk but
+cannot stop every attack. You are responsible for your settings, your backups
+and the tools you connect.
+
+7. Limit on liability
+
+As far as the law allows, RoneSec is not liable for lost profits, lost data,
+business interruption, or indirect, special, incidental or consequential
+damages. Its total liability for the Software is limited to 50 US dollars.
+Nothing here limits liability that the law does not allow to be limited.
+
+8. Ending
+
+You may end this license at any time by deleting the Software. It ends by itself
+if you break it and do not fix that within 30 days of learning about it. You
+must then stop using the Software and delete your copies. Sections 2, 3, 6, 7
+and 9 continue.
+
+9. General
+
+If you are a consumer, you keep the protection of the law where you live. You
+will follow US export control and sanctions laws. If a term cannot be enforced,
+the rest stays in force.
